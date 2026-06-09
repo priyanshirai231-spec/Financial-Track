@@ -1,0 +1,17 @@
+{
+  "name": "harry",
+  "version": "1.0.0",
+  "description": "Its aan amazing package",
+  "license": "ISC",
+  "author": "harry",
+  "main": "new node.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}

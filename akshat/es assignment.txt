@@ -1,0 +1,342 @@
+Page 1 – Unit 1: Ecosystem (Detailed)
+1.1 Introduction
+
+An ecosystem is a structural and functional unit of nature composed of living organisms interacting with each other and with their physical environment.
+
+It includes producers, consumers, decomposers, and abiotic components such as soil, air, and water.
+
+Ecosystems can vary greatly in size—from a small pond to an entire forest or ocean.
+
+The stability of an ecosystem depends on energy flow and nutrient cycling.
+
+Human activities often disturb natural ecosystems, affecting biodiversity.
+
+1.2 Aquatic and Terrestrial Ecosystem
+1.2.1 Natural Ecosystem
+
+These ecosystems develop naturally without human intervention.
+
+They maintain themselves through natural processes like succession and nutrient cycles.
+
+Examples:
+
+Forests: Provide oxygen, store carbon, support millions of species.
+
+Oceans: Largest ecosystems, regulate climate, provide food.
+
+Deserts: Low rainfall, adapted species like cacti and camels.
+
+1.2.2 Artificial Ecosystems
+
+Human-made and require continuous management for survival.
+
+They often have limited biodiversity compared to natural ecosystems.
+
+Examples:
+
+Agricultural lands (monocultures).
+
+Zoos and gardens maintained artificially.
+
+Aquariums requiring controlled environment.
+
+Page 2 – Structure of Ecosystem (Expanded)
+1.3 Structure of Ecosystem
+1.3.1 Biotic Components
+
+Producers (Autotrophs):
+
+Green plants, algae, and some bacteria.
+
+Convert solar energy into chemical energy through photosynthesis.
+
+Consumers (Heterotrophs):
+
+Primary consumers: Herbivores (deer, rabbits).
+
+Secondary consumers: Carnivores (fox, snakes).
+
+Tertiary consumers: Top predators (lions, hawks).
+
+Decomposers:
+
+Fungi and bacteria break down dead organisms.
+
+Recycle nutrients back to the environment.
+
+1.3.2 Abiotic Components
+
+Physical factors: Temperature, light, humidity, water.
+
+Chemical factors: pH of soil, minerals, oxygen, CO₂.
+
+Climatic factors: Rainfall, wind patterns, climate.
+
+Essential for determining organism distribution.
+
+Page 3 – Food Chain, Food Web & Biogeochemical Cycles (Detailed)
+1.4 Food Chain
+
+Represents the linear transfer of energy from one trophic level to another.
+
+Energy flow is unidirectional – only 10% energy is passed to next level.
+
+Types:
+
+Grazing Food Chain: Starts with green plants.
+
+Detritus Food Chain: Starts with dead organic matter.
+
+1.4.2 Food Web
+
+A complex network of interconnected food chains.
+
+Provides stability—if one species decreases, others can take its role.
+
+More realistic representation of energy flow in nature.
+
+1.5 Biogeochemical Cycles
+1.5.1 Carbon Cycle
+
+Carbon is exchanged among the atmosphere, oceans, soil, and living organisms.
+
+Key processes: photosynthesis, respiration, fossil fuel burning, decomposition.
+
+1.5.2 Nitrogen Cycle
+
+Atmospheric nitrogen (N₂) is converted into usable forms.
+
+Steps: nitrogen fixation, nitrification, ammonification, denitrification.
+
+Essential for protein synthesis.
+
+1.5.3 Sulphur Cycle
+
+Sulphur moves from rocks → atmosphere → soil → plants → animals.
+
+Burning fossil fuels releases SO₂ → acid rain.
+
+1.5.4 Phosphorus Cycle
+
+Unlike other cycles, it has no atmospheric component.
+
+Found in rocks, released by weathering → absorbed by plants → animals → decomposers.
+
+Page 4 – Global Warming & Ozone Depletion (Expanded)
+1.6 Global Warming
+
+Caused by increased concentration of greenhouse gases like CO₂, CH₄, and N₂O.
+
+Sources: deforestation, burning fossil fuels, industrial activities, agriculture.
+
+Impacts:
+
+Rising sea levels due to melting glaciers.
+
+Heatwaves, floods, unpredictable weather.
+
+Extinction of species due to habitat changes.
+
+Threat to food security.
+
+1.6.1 Ozone Depletion
+
+Ozone layer protects Earth from harmful UV radiation.
+
+Depletion due to CFCs, halons, methyl bromide.
+
+Effects:
+
+Skin cancer, cataracts in humans.
+
+Damage to plankton and marine ecosystems.
+
+Reduced plant growth.
+
+Page 5 – Unit 2: Air and Noise Pollution (Expanded)
+2.1 Introduction
+
+Pollution is the contamination of environment with harmful substances called pollutants.
+
+It affects health, climate, ecosystems, and materials.
+
+2.2 Air Pollution
+2.2.1 Natural Sources
+
+Volcanic eruptions, forest fires, pollen, dust storms.
+
+2.2.2 Man-made Sources
+
+Industries, vehicle emissions, burning of garbage, power plants.
+
+Page 6 – Air Pollutants & Control Methods (Expanded)
+2.3 Air Pollutants
+2.3.1 Particulate Pollutants
+
+Includes PM2.5, PM10, soot, dust, aerosols.
+
+Causes asthma, bronchitis, lung cancer.
+
+2.4 Gaseous Pollution Control
+2.4.1 Absorber
+
+Polluted gas is passed through liquid to remove pollutants.
+
+2.4.2 Catalytic Converter
+
+Converts harmful CO, hydrocarbons, NOx into CO₂ & water.
+
+2.4.3 Effects of Air Pollution
+
+Refrigerants damage ozone layer.
+
+Internal Combustion Engines release toxic gases.
+
+Boilers emit SO₂ & NOx → acid rain.
+
+Page 7 – Noise Pollution (Expanded)
+2.5 Noise Pollution
+
+Defined as unwanted or unpleasant sound above 65 dB.
+
+2.5.1 Sources
+
+Heavy traffic, aircraft, construction sites, machines, loudspeakers.
+
+2.5.2 Measurement
+
+Measured using Sound Level Meter.
+
+Unit: decibel (dB).
+
+2.5.3 Effects
+
+Permanent hearing loss.
+
+Stress, depression, hypertension.
+
+Reduced work efficiency.
+
+Sleep disturbances.
+
+2.5.4 Noise Rules (2000)
+
+Silent zone: 50 dB
+
+Residential: 55 dB
+
+Commercial: 65 dB
+
+Industrial: 75 dB
+
+Page 8 – Unit 3: Renewable Energy (Detailed)
+3.1 Introduction
+
+Renewable energy is eco-friendly and reduces carbon emissions.
+
+Helps in energy security and sustainable development.
+
+3.2 Solar Energy
+3.2.1 Flat Plate Collector
+
+Used in solar water heaters.
+
+Works silently and requires low maintenance.
+
+3.2.2 Theory
+
+Solar radiation is absorbed and converted to heat.
+
+Uses selective coatings for maximum absorption.
+
+3.2.3 Importance of Coating
+
+Black coatings absorb more sunlight.
+
+Reduces heat loss.
+
+3.2.4 Solar Devices
+
+Solar pond, solar still, solar dryers.
+
+Page 9 – Biomass, Wind & Emerging Energies (Expanded)
+3.3 Biomass
+
+Combustion of wood, agricultural waste, cow dung, etc.
+
+Biogas plants produce methane for cooking and lighting.
+
+3.4 Wind Energy
+
+Wind turbines convert kinetic energy of wind to electricity.
+
+India ranks among top wind energy producers.
+
+3.5 New Energy Sources
+3.5.1 Tidal & Wave Energy
+
+Energy from tides and sea waves.
+
+3.5.2 Hydrogen Energy
+
+Clean fuel; produces water on burning.
+
+3.5.3 Ocean Energy
+
+Includes tidal, wave, and ocean thermal energy.
+
+3.5.4 Geothermal Energy
+
+Heat from Earth’s interior used for electricity generation.
+
+Page 10 – Unit 4: Solid Waste Management (Expanded)
+4.1 Introduction
+
+Solid waste includes household waste, industrial waste, agricultural waste, biomedical waste etc.
+
+4.2 Solid Waste Generation
+4.2.1 Municipal Waste
+
+Kitchen waste, paper, plastic, e-waste.
+
+4.2.2 E-waste
+
+Computers, mobiles, TV, batteries.
+
+Contains toxic metals.
+
+4.2.3 Biomedical Waste
+
+Hospital waste: syringes, medicines, blood samples.
+
+4.4 Waste Management Methods
+
+Collection & segregation at source.
+
+3R Principles: Reduce, Reuse, Recycle.
+
+Composting for organic waste.
+
+Sanitary landfills for safe disposal.
+
+Energy recovery through waste-to-energy plants.
+
+4.5 Environmental Acts
+
+Air Act 1981
+
+Water Act 1974
+
+Air Quality Act 2004
+
+4.6 Pollution Control Boards
+
+Cenral Pollution Control Board (CPCB): sets standards, monitors pollution.
+
+State Pollution Control Boards: implement laws at state level.
+
+4.7 Carbon Footprint & Credit
+
+Carbon footprint: total emissions caused by individual or organization.
+
+Carbon credit: tradable certificate for reducing emissions.
